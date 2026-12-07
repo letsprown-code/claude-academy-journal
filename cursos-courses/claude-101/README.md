@@ -1,0 +1,28 @@
+# Claude 101
+
+| Plataforma | Curso | Situação | Fonte |
+| --- | --- | --- | --- |
+| Claude Academy (Anthropic) | Claude 101 | ⬜ A fazer | [academy.claude.com/courses/claude-101](https://academy.claude.com/courses/claude-101) |
+
+**Formato:** 13 aulas, 1 quiz, cerca de 2 h 30. Dá um certificado de conclusão (completion badge).
+
+**Do que trata (resumo nosso):** o ponto de partida para usar o Claude no trabalho, da primeira conversa e de como escrever bons pedidos (prompts) até projetos, artefatos, skills e ferramentas conectadas.
+
+## Aulas
+
+| Nº | Bloco | Aula (título no curso) | Nota | Situação |
+| --- | --- | --- | --- | --- |
+| 01 | Meet Claude | What is Claude? | — | ⬜ |
+| 02 | Meet Claude | Your first conversation with Claude | — | ⬜ |
+| 03 | Meet Claude | Getting better results | — | ⬜ |
+| 04 | Meet Claude | How you'll work with Claude on your desktop | — | ⬜ |
+| 05 | Organizing your work and knowledge | Introduction to projects | — | ⬜ |
+| 06 | Organizing your work and knowledge | Creating with artifacts | — | ⬜ |
+| 07 | Organizing your work and knowledge | Working with skills | — | ⬜ |
+| 08 | Expanding Claude's reach | Connecting your tools | — | ⬜ |
+| 09 | Expanding Claude's reach | Enterprise search | — | ⬜ |
+| 10 | Expanding Claude's reach | Research for deep dives | — | ⬜ |
+| 11 | Putting it all together | Claude in action: use-cases by role | — | ⬜ |
+| 12 | Putting it all together | Other ways to work with Claude | — | ⬜ |
+| 13 | Conclusion & badge | What's next? | — | ⬜ |
+| — | Conclusion & badge | Course quiz (feito pela Letícia) | — | ⬜ |
