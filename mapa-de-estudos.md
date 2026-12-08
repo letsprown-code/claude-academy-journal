@@ -8,12 +8,18 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | Claude 101 | Base: recursos principais do Claude no trabalho | ⬜ A fazer | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (1 de 13 aulas) | — |
 | 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
 | 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra | ⬜ A fazer | — |
 | 5 | Introduction to Claude Cowork | Trabalhar com o Claude em arquivos e projetos reais | ⬜ A fazer | — |
 | 6 | Building effective human-agent teams | Times de pessoas e agentes | ⬜ A fazer | — |
+
+## O que já aprendi
+
+| Curso · Aula | O que aprendi |
+| --- | --- |
+| Claude 101 · Aula 1 | Diferenciar caixa de busca de parceiro de pensamento; o que são Constitutional AI, steerable e janela de contexto; onde o Claude existe |
 
 ## Fase 2 (opcional, decidir depois da fase 1)
 
