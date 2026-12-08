@@ -8,7 +8,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (1 de 13 aulas) | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (2 de 13 aulas) | — |
 | 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
 | 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra | ⬜ A fazer | — |
@@ -20,6 +20,13 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | Curso · Aula | O que aprendi |
 | --- | --- |
 | Claude 101 · Aula 1 | Diferenciar caixa de busca de parceiro de pensamento; o que são Constitutional AI, steerable e janela de contexto; onde o Claude existe |
+| Claude 101 · Aula 2 | Escrever um pedido em 3 partes (cenário, tarefa, regras); dar contexto com arquivos, conectores e instruções; ajustar a resposta conversando; memória e skills |
+
+## Complementos guardados
+
+| Complemento | Para usar em |
+| --- | --- |
+| [Pensamento crítico, habilidades prévias e IA](complementos/ai-fluency-pensamento-critico-e-ia.md) | AI Fluency · Discernment |
 
 ## Fase 2 (opcional, decidir depois da fase 1)
 

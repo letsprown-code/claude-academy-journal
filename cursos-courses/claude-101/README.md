@@ -2,7 +2,7 @@
 
 | Plataforma | Curso | Situação | Fonte |
 | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 🟡 Em andamento (1 de 13 aulas) | [academy.claude.com/courses/claude-101](https://academy.claude.com/courses/claude-101) |
+| Claude Academy (Anthropic) | Claude 101 | 🟡 Em andamento (2 de 13 aulas) | [academy.claude.com/courses/claude-101](https://academy.claude.com/courses/claude-101) |
 
 **Formato:** 13 aulas, 1 quiz, cerca de 2 h 30. Dá um certificado de conclusão (completion badge).
 
@@ -12,8 +12,8 @@
 
 | Nº | Bloco | Aula (título no curso) | Nota | Situação |
 | --- | --- | --- | --- | --- |
-| 01 | Meet Claude | What is Claude? | [nota](01-what-is-claude.md) | ✅ Estudada |
-| 02 | Meet Claude | Your first conversation with Claude | — | ⬜ |
+| 01 | Meet Claude | What is Claude? | [nota](01-what-is-claude.md) | ✅ Estudada, exercício 6 de 6 |
+| 02 | Meet Claude | Your first conversation with Claude | [nota](02-your-first-conversation-with-claude.md) | ✅ Estudada, exercício feito |
 | 03 | Meet Claude | Getting better results | — | ⬜ |
 | 04 | Meet Claude | How you'll work with Claude on your desktop | — | ⬜ |
 | 05 | Organizing your work and knowledge | Introduction to projects | — | ⬜ |

@@ -16,5 +16,19 @@ Termos que aparecem nas aulas e nos quizzes da Claude Academy, em inglês e port
 | tokens | tokens | Pedaços de texto que medem o tamanho da janela de contexto | Claude 101 · Aula 1 |
 | upload | enviar um arquivo | Mandar um documento para o Claude ler | Claude 101 · Aula 1 |
 | Thinking | raciocínio | Recurso em que o Claude pensa passo a passo antes de responder | Claude 101 · Aula 1 |
+| prompt | pedido | O que você escreve para o Claude | Claude 101 · Aula 2 |
+| setting the stage | montar o cenário | Dizer quem você é, o objetivo e o contexto | Claude 101 · Aula 2 |
+| defining the task | definir a tarefa | Dizer o que o Claude deve fazer: escrever, analisar, construir | Claude 101 · Aula 2 |
+| specifying rules | dar as regras | Dizer estilo, tom, formato e exemplos | Claude 101 · Aula 2 |
+| context | contexto | O que o Claude sabe da sua situação | Claude 101 · Aula 2 |
+| connectors | conectores | Acesso a fontes como o Google Drive | Claude 101 · Aula 2 |
+| Instructions | instruções | Preferências escritas nas Configurações que valem para todas as conversas | Claude 101 · Aula 2 |
+| iterate | ajustar em rodadas | Ir e voltar até a resposta servir | Claude 101 · Aula 2 |
+| follow-up | pergunta de continuação | Pedir mais detalhe ou outro ângulo | Claude 101 · Aula 2 |
+| feedback | retorno | Dizer o que gostou e o que não gostou | Claude 101 · Aula 2 |
+| redirect / restart | corrigir o rumo / recomeçar | Trazer o Claude de volta ou abrir conversa nova | Claude 101 · Aula 2 |
+| Memory | memória | O Claude guarda sozinho o contexto importante das conversas | Claude 101 · Aula 2 |
+| Skills | skills | Instruções reutilizáveis para tarefas específicas | Claude 101 · Aula 2 |
+| workflows | fluxos de trabalho | Os passos que você segue numa tarefa | Claude 101 · Aula 2 |
 | length limit | limite de tamanho | Limite de quanto cabe numa conversa | Complemento (central de ajuda) |
 | usage limit | limite de uso | Quanto você pode usar o Claude num período (5 horas ou semana) | Complemento (central de ajuda) |
