@@ -27,7 +27,7 @@ claude-academy-journal/
 
 | Ordem | Curso | Situação |
 | --- | --- | --- |
-| 1 | Claude 101 | ⬜ A fazer |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | 🟡 Em andamento (1 de 13 aulas) |
 | 2 | AI Fluency: Framework & Foundations | ⬜ A fazer |
 | 3 | AI Fluency for students | ⬜ A fazer |
 | 4 | AI Capabilities and Limitations | ⬜ A fazer |
