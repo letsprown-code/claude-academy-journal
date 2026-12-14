@@ -30,5 +30,20 @@ Termos que aparecem nas aulas e nos quizzes da Claude Academy, em inglês e port
 | Memory | memória | O Claude guarda sozinho o contexto importante das conversas | Claude 101 · Aula 2 |
 | Skills | skills | Instruções reutilizáveis para tarefas específicas | Claude 101 · Aula 2 |
 | workflows | fluxos de trabalho | Os passos que você segue numa tarefa | Claude 101 · Aula 2 |
+| generic | genérico | Resposta que serve para qualquer um, sem a sua situação | Claude 101 · Aula 3 |
+| format | formato | O jeito de apresentar: tópicos, tabela, parágrafos | Claude 101 · Aula 3 |
+| confident-sounding | que parece confiante | Informação que soa certa, mesmo estando errada | Claude 101 · Aula 3 |
+| verify | conferir | Checar por fora se a informação está certa | Claude 101 · Aula 3 |
+| first draft | primeiro rascunho | A primeira resposta, que ainda será ajustada | Claude 101 · Aula 3 |
+| specific feedback | retorno específico | Dizer exatamente o que mudar | Claude 101 · Aula 3 |
+| start fresh | recomeçar do zero | Abrir uma conversa nova com um pedido mais claro | Claude 101 · Aula 3 |
+| AI Fluency | fluência em IA | Saber colaborar bem com a IA, com julgamento | Claude 101 · Aula 3 |
+| Delegation | delegação | Decidir o que fica com você e o que vai para a IA | Claude 101 · Aula 3 |
+| Description | descrição | Comunicar com clareza o que você quer | Claude 101 · Aula 3 |
+| Discernment | discernimento | Avaliar com olhar crítico o que a IA entrega | Claude 101 · Aula 3 |
+| Diligence | diligência | Usar com responsabilidade, ética e transparência | Claude 101 · Aula 3 |
+| evals / evaluations | avaliações | Testes simples para ver se a IA serve para uma tarefa | Claude 101 · Aula 3 |
+| delegate | delegar | Passar uma tarefa para a IA | Claude 101 · Aula 3 |
+| accountable | responsável | Quem responde pelo resultado final | Claude 101 · Aula 3 |
 | length limit | limite de tamanho | Limite de quanto cabe numa conversa | Complemento (central de ajuda) |
 | usage limit | limite de uso | Quanto você pode usar o Claude num período (5 horas ou semana) | Complemento (central de ajuda) |
