@@ -8,7 +8,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (3 de 13 aulas) | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (4 de 13 aulas) | — |
 | 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
 | 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra | ⬜ A fazer | — |
@@ -22,6 +22,11 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | Claude 101 · Aula 1 | Diferenciar caixa de busca de parceiro de pensamento; o que são Constitutional AI, steerable e janela de contexto; onde o Claude existe |
 | Claude 101 · Aula 2 | Escrever um pedido em 3 partes (cenário, tarefa, regras); dar contexto com arquivos, conectores e instruções; ajustar a resposta conversando; memória e skills |
 | Claude 101 · Aula 3 | Os 5 problemas mais comuns e como resolver; tratar a primeira resposta como rascunho; os 4 Ds do Framework de AI Fluency; testar o Claude numa tarefa minha (evals) |
+| Claude 101 · Aula 4 | Os 3 formatos de trabalho no app de desktop (turno a turno, entregar o trabalho, construir software) e como escolher o formato pela tarefa |
+
+## Progresso na plataforma
+
+Em 14/12/2026 importei o progresso do Skilljar para a Claude Academy (vieram só as inscrições no Claude 101 e no Claude Code in action) e marquei as aulas 1 a 4 do Claude 101 como concluídas na Academy.
 
 ## Complementos guardados
 

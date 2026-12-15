@@ -2,7 +2,7 @@
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 1 de 13 · bloco Meet Claude | ✅ Estudada (falta o exercício interativo da página) | [What is Claude?](https://academy.claude.com/courses/claude-101/what-is-claude) |
+| Claude Academy (Anthropic) | Claude 101 | 1 de 13 · bloco Meet Claude | ✅ Estudada, com o exercício interativo feito (6 de 6) | [What is Claude?](https://academy.claude.com/courses/claude-101/what-is-claude) |
 
 ## Introdução
 
@@ -22,7 +22,7 @@ Muita gente começa usando o Claude como se fosse o Google e aproveita pouco. O 
 
 **Na prática:** no começo eu usava o Claude como uma busca do Google; hoje uso como parceiro de pensamento, por exemplo para comparar o currículo com uma vaga.
 
-**Na página da aula:** um exercício interativo com 6 pedidos reais, em que você decide qual precisa de caixa de busca e qual precisa de parceiro de pensamento.
+**Na página da aula:** um exercício interativo com 6 pedidos reais, em que você decide qual precisa de caixa de busca e qual precisa de parceiro de pensamento. Fiz em 14/12/2026 e classifiquei os 6 do jeito que a aula esperava. A lição que fica: o tema não decide nada; o que separa os dois lados é se a tarefa precisa do seu contexto e de ida e volta.
 
 ## Conceitos 2 e 3 · Constitutional AI e steerable
 

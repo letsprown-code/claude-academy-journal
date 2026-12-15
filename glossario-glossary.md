@@ -45,5 +45,20 @@ Termos que aparecem nas aulas e nos quizzes da Claude Academy, em inglês e port
 | evals / evaluations | avaliações | Testes simples para ver se a IA serve para uma tarefa | Claude 101 · Aula 3 |
 | delegate | delegar | Passar uma tarefa para a IA | Claude 101 · Aula 3 |
 | accountable | responsável | Quem responde pelo resultado final | Claude 101 · Aula 3 |
+| desktop app | app de desktop | O programa do Claude instalado no computador | Claude 101 · Aula 4 |
+| turn by turn | turno a turno | Conversa de ida e volta, uma rodada por vez | Claude 101 · Aula 4 |
+| hand off | entregar, passar adiante | Dar a tarefa inteira para o Claude fazer | Claude 101 · Aula 4 |
+| outcome | resultado | O que você quer no final, e não o primeiro passo | Claude 101 · Aula 4 |
+| agentically | de forma agêntica | O Claude planeja e executa vários passos sozinho | Claude 101 · Aula 4 |
+| deliverable | entrega | O resultado pronto: arquivo, relatório, planilha | Claude 101 · Aula 4 |
+| scheduled task | tarefa agendada | Tarefa que roda sozinha num horário definido | Claude 101 · Aula 4 |
+| subagents | subagentes | Ajudantes que dividem um trabalho grande em paralelo | Claude 101 · Aula 4 |
+| local folder access | acesso a pastas locais | O Claude lê e salva numa pasta do computador | Claude 101 · Aula 4 |
+| computer use | uso do computador | O Claude opera o computador quando não há conector | Claude 101 · Aula 4 |
+| plugins | plugins | Pacotes prontos de skills, conectores e agentes | Claude 101 · Aula 4 |
+| codebase | base de código | O conjunto de arquivos de código de um projeto | Claude 101 · Aula 4 |
+| shape of work | formato de trabalho | O tipo de trabalho que a tarefa pede | Claude 101 · Aula 4 |
+| quick entry | entrada rápida | Atalho para abrir o Claude por cima de qualquer tela | Claude 101 · Aula 4 |
+| dictation | ditado | Falar em vez de digitar | Claude 101 · Aula 4 |
 | length limit | limite de tamanho | Limite de quanto cabe numa conversa | Complemento (central de ajuda) |
 | usage limit | limite de uso | Quanto você pode usar o Claude num período (5 horas ou semana) | Complemento (central de ajuda) |

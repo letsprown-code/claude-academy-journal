@@ -2,7 +2,7 @@
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 3 de 13 · bloco Meet Claude | ✅ Estudada | [Getting better results](https://academy.claude.com/courses/claude-101/getting-better-results) |
+| Claude Academy (Anthropic) | Claude 101 | 3 de 13 · bloco Meet Claude | ✅ Estudada, com o "Check your understanding" feito (nada para revisar) | [Getting better results](https://academy.claude.com/courses/claude-101/getting-better-results) |
 
 ## Introdução
 
@@ -114,6 +114,10 @@ Rio dirige um programa social e, todo trimestre, analisa presença e emprego dos
 **O laço delegação–diligência:** testar muda o que você decide delegar. E, mesmo depois de validar, você continua responsável por conferir os números e por ser transparente sobre o papel da IA.
 
 **Se você não domina dados:** a aula sugere pedir à IA que explique cada passo, como faria com um analista de dados do time, até entender o resultado.
+
+## Check your understanding
+
+No fim da aula, o Claude faz 4 perguntas para responder com as próprias palavras e devolve um comentário escrito, sem nota. Fiz em 14/12/2026: os comentários de lembrar, entender e aplicar foram positivos, e o resultado foi "nada para revisar". As respostas não ficam aqui, porque este repositório é público.
 
 ## Termos desta aula
 
