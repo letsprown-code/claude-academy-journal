@@ -1,14 +1,16 @@
-# Aula 2 · Your first conversation with Claude (Sua primeira conversa com o Claude)
+# Aula 2 · Start your first conversation (antes: Your first conversation with Claude)
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 2 de 13 · bloco Meet Claude | ✅ Estudada, com o exercício prático feito | [Your first conversation with Claude](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude) |
+| Claude Academy (Anthropic) | Claude 101 | 2 de 9 · bloco Collaborate with Claude effectively (antes: 2 de 13, bloco Meet Claude) | ✅ Estudada e marcada na Academy, com o exercício prático feito | [Start your first conversation](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude) |
+
+**A aula foi reescrita em dezembro de 2026.** O que está abaixo é a versão que estudei. A versão nova (os 4 passos com o caso da Rosa: objetivo, contexto, refinar e verificar) está em [versões novas das aulas](versoes-novas-dezembro-2026.md).
 
 ## Introdução
 
 A aula ensina a escrever um bom pedido (prompt), dar contexto ao Claude, ajustar a resposta conversando e fazer o Claude lembrar de você. Ideia central: o Claude traz a inteligência; você traz o contexto e a experiência que dão sentido ao trabalho.
 
-A página avisa que o vídeo é de dezembro de 2025 e que partes do Claude mudaram desde então; as mudanças estão indicadas abaixo.
+A página avisava que o vídeo era de dezembro de 2025 e que partes do Claude tinham mudado desde então; as mudanças estão indicadas abaixo.
 
 ## Conceito 1 · O bom pedido em 3 partes
 
@@ -20,7 +22,7 @@ Todo trabalho com o Claude começa com um pedido. A aula recomenda escrever como
 | Definir a tarefa (*defining the task*) | O que você quer que o Claude faça: escrever, analisar, construir? | "Pesquise o mercado: tendências, concorrentes e oportunidades" | "Compare meu currículo com esta vaga" |
 | Dar as regras (*specifying rules*) | Que estilo, tom, formato ou exemplos o Claude deve seguir? | "Use pesquisa atual com fontes, em relatório de até 5 páginas" | "Responda em tabela e não invente nada" |
 
-**De onde vem:** a aula diz que essas três partes são adaptadas do Framework 4D de AI Fluency, estudado no curso 2 do plano.
+**De onde vem:** a aula dizia que essas três partes são adaptadas do Framework 4D de AI Fluency, estudado no curso 2 do plano.
 
 ## Conceito 2 · Dar contexto ao Claude
 
@@ -63,7 +65,7 @@ A conversa com o Claude é feita para ir e voltar. Se a primeira resposta não f
 
 **Onde ligar a memória:** Settings (Configurações), procure por *Memory*. O botão se chama *Generate memory from chats*. Ali também dá para ver, editar ou apagar o que o Claude lembra.
 
-**Mais sobre skills:** a aula 7, *Working with skills*, ensina a ativar e criar skills.
+**Mais sobre skills:** a aula *Do tasks your way with skills* (hoje a aula 6) ensina a criar e usar skills. Veja a [nota](07-working-with-skills.md).
 
 **Diferença das Instruções:** as Instruções você escreve uma vez e valem sempre; a memória o Claude vai montando sozinho, a partir das conversas.
 
@@ -83,7 +85,7 @@ flowchart TD
 
 ## Exercício prático
 
-A aula termina pedindo para mandar um pedido real ao Claude. Fiz um pedido sobre um projeto pessoal e conferi as 3 partes: o cenário estava completo; a tarefa e as regras precisaram de ajuste conversando, e o contexto (a ideia que me inspirou) entrou mesmo sem link.
+A aula terminava pedindo para mandar um pedido real ao Claude. Fiz um pedido sobre um projeto pessoal e conferi as 3 partes: o cenário estava completo; a tarefa e as regras precisaram de ajuste conversando, e o contexto (a ideia que me inspirou) entrou mesmo sem link.
 
 ## Termos desta aula
 

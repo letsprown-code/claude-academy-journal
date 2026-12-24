@@ -2,7 +2,9 @@
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 1 de 13 · bloco Meet Claude | ✅ Estudada, com o exercício interativo feito (6 de 6) | [What is Claude?](https://academy.claude.com/courses/claude-101/what-is-claude) |
+| Claude Academy (Anthropic) | Claude 101 | 1 de 9 · bloco Collaborate with Claude effectively (antes: 1 de 13, bloco Meet Claude) | ✅ Estudada e marcada na Academy | [What is Claude?](https://academy.claude.com/courses/claude-101/what-is-claude) |
+
+**A aula foi reescrita em dezembro de 2026.** O que está abaixo é a versão que estudei, com o exercício interativo feito (6 de 6). A versão nova (o Claude como colaborador: de onde parte, como pensa, o que produz) está em [versões novas das aulas](versoes-novas-dezembro-2026.md).
 
 ## Introdução
 
@@ -22,7 +24,7 @@ Muita gente começa usando o Claude como se fosse o Google e aproveita pouco. O 
 
 **Na prática:** no começo eu usava o Claude como uma busca do Google; hoje uso como parceiro de pensamento, por exemplo para comparar o currículo com uma vaga.
 
-**Na página da aula:** um exercício interativo com 6 pedidos reais, em que você decide qual precisa de caixa de busca e qual precisa de parceiro de pensamento. Fiz em 14/12/2026 e classifiquei os 6 do jeito que a aula esperava. A lição que fica: o tema não decide nada; o que separa os dois lados é se a tarefa precisa do seu contexto e de ida e volta.
+**Na página da aula (versão anterior):** um exercício interativo com 6 pedidos reais, em que você decide qual precisa de caixa de busca e qual precisa de parceiro de pensamento. Fiz em 14/12/2026 e classifiquei os 6 do jeito que a aula esperava. A lição que fica: o tema não decide nada; o que separa os dois lados é se a tarefa precisa do seu contexto e de ida e volta.
 
 ## Conceitos 2 e 3 · Constitutional AI e steerable
 
