@@ -60,5 +60,24 @@ Termos que aparecem nas aulas e nos quizzes da Claude Academy, em inglês e port
 | shape of work | formato de trabalho | O tipo de trabalho que a tarefa pede | Claude 101 · Aula 4 |
 | quick entry | entrada rápida | Atalho para abrir o Claude por cima de qualquer tela | Claude 101 · Aula 4 |
 | dictation | ditado | Falar em vez de digitar | Claude 101 · Aula 4 |
+| project | projeto | Espaço próprio com instruções, arquivos e conversas | Claude 101 · Aula 5 |
+| project knowledge / knowledge base | base de conhecimento | Arquivos que o Claude consulta em todas as conversas do projeto | Claude 101 · Aula 5 |
+| project instructions | instruções do projeto | Como o Claude deve responder dentro do projeto | Claude 101 · Aula 5 |
+| self-contained | independente, separado | Que tem tudo o que precisa dentro dele | Claude 101 · Aula 5 |
+| workspace | espaço de trabalho | Lugar onde um trabalho é organizado | Claude 101 · Aula 5 |
+| visibility | visibilidade | Quem consegue ver o projeto | Claude 101 · Aula 5 |
+| Retrieval Augmented Generation (RAG) | geração aumentada por recuperação | O Claude busca só os trechos relevantes dos arquivos | Claude 101 · Aula 5 |
+| permission levels | níveis de permissão | O que cada pessoa pode fazer no projeto | Claude 101 · Aula 5 |
+| Can view / Can edit / Owner | pode ver / pode editar / dono | Os 3 níveis de permissão de um projeto | Claude 101 · Aula 5 |
+| Shared with you | compartilhados com você | Onde aparecem os projetos que outras pessoas compartilharam | Claude 101 · Aula 5 |
+| pin | fixar | Deixar o projeto no topo para achar rápido | Claude 101 · Aula 5 |
+| artifact | artefato | Trabalho feito com o Claude que abre ao lado da conversa e pode ser editado e compartilhado | Claude 101 · Aula 6 |
+| deck | apresentação | Conjunto de slides | Claude 101 · Aula 6 |
+| mockup | maquete de tela | Desenho de uma tela para ver como vai ficar | Claude 101 · Aula 6 |
+| dashboard | painel | Página de gráficos e números | Claude 101 · Aula 6 |
+| whiteboard | quadro branco | Espaço para organizar ideias em notas e setas | Claude 101 · Aula 6 |
+| comment | comentário | Nota num lugar exato do artefato | Claude 101 · Aula 6 |
+| export | exportar | Gerar uma cópia em outro formato, que não se atualiza | Claude 101 · Aula 6 |
+| Viewer / Commenter / Editor / Contributor | quem vê / comenta / edita / muda dados | Níveis de acesso a um artefato | Claude 101 · Aula 6 |
 | length limit | limite de tamanho | Limite de quanto cabe numa conversa | Complemento (central de ajuda) |
 | usage limit | limite de uso | Quanto você pode usar o Claude num período (5 horas ou semana) | Complemento (central de ajuda) |
