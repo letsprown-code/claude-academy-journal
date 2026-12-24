@@ -84,4 +84,4 @@ Conectar um app e pedir, só lendo, o que mudou nos últimos dias, com o link de
 
 ## Termos desta aula
 
-connector (conector) · live access (acesso ao vivo) · permissions (permissões) · scope (escopo) · revoke access (revogar o acesso) · Auto / Manual · Connectors Directory (diretório de conectores) · source (fonte). Entram no [glossário](../../glossario-glossary.md) na próxima atualização.
+connector (conector) · live access (acesso ao vivo) · permissions (permissões) · scope (escopo) · revoke access (revogar o acesso) · Auto / Manual · Connectors Directory (diretório de conectores) · source (fonte). Todos estão no [glossário](../../glossario-glossary.md).
