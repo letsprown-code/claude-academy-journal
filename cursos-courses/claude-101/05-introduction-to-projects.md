@@ -1,16 +1,18 @@
-# Aula 5 · Introduction to projects (Introdução aos projetos)
+# Reach your goals with projects (antes: Introduction to projects)
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 5 de 13 · bloco Organizing your work and knowledge | 🟡 Material pronto; faltam a reflexão e a marcação na Academy | [Introduction to projects](https://academy.claude.com/courses/claude-101/introduction-to-projects) |
+| Claude Academy (Anthropic) | Claude 101 | 5 de 9 · bloco Extend Claude's capabilities (antes: 5 de 13) | ✅ Marcada na Academy · falta a reflexão | [Reach your goals with projects](https://academy.claude.com/courses/claude-101/introduction-to-projects) |
 
-## Introdução
+**A aula foi reescrita em dezembro de 2026.** O que está abaixo é a versão que estudei em 15/12/2026. A versão nova (caso da Misha, memória do projeto e coordenador de projeto) está em [versões novas das aulas](versoes-novas-dezembro-2026.md).
 
-Primeira aula do bloco sobre organizar o trabalho e o conhecimento. Mostra o que é um projeto, quando vale criar um, como montar e como trabalhar em equipe. Tem vídeo com transcrição, texto, passo a passo, exemplos e perguntas de reflexão.
+## Introdução (versão anterior)
+
+Primeira aula do bloco sobre organizar o trabalho e o conhecimento. Mostra o que é um projeto, quando vale criar um, como montar e como trabalhar em equipe.
 
 **Ideia central:** um projeto é um espaço próprio onde instruções e arquivos valem para todas as conversas, sem repetir nada.
 
-**Aviso da página sobre o vídeo:** o menu de "estilo" (*Use style*) que o vídeo mostra foi descontinuado; hoje as **skills** (aula 7) fazem esse papel. E hoje você **fixa** (*pin*) um projeto, em vez de marcar com estrela. Onde o vídeo e o texto diferem, vale o texto.
+**Aviso que a página trazia sobre o vídeo:** o menu de "estilo" (*Use style*) foi descontinuado; as **skills** fazem esse papel. E você **fixa** (*pin*) um projeto, em vez de marcar com estrela.
 
 ## Conceito 1 · O que é um projeto
 
@@ -40,8 +42,6 @@ flowchart LR
 
 ## Conceito 2 · Quando vale criar um projeto
 
-Para trabalho que continua, e não para uma pergunta solta. Basta um destes sinais:
-
 | Sinal (segundo a aula) | Exemplos da aula |
 | --- | --- |
 | Materiais de referência que você usa de novo | Notas de reunião, pesquisas, relatórios, dados históricos |
@@ -59,19 +59,11 @@ flowchart LR
 
 *Descrição do diagrama: configurar, escrever as instruções e enviar os arquivos; depois disso, tudo vale em cada conversa do projeto.*
 
-| Passo | O que fazer, segundo a aula |
-| --- | --- |
-| 1 · Configurar | **Projects** > **+ New Project**. Nome que descreve o trabalho e descrição curta (o Claude não lê a descrição; ela é para você e o time). Visibilidade: privado ou compartilhado (Claude for Work) |
-| 2 · Instruções | **Add** ou **+** ao lado de *Instructions*. Contexto, processo, tom e requisitos. **Save instructions**. Somam com as suas preferências pessoais |
-| 3 · Base de conhecimento | Em *Context* ou *Files*, **Add** ou **+**. PDF, DOCX, CSV, TXT, HTML e outros. Google Drive depois de conectar, e só em projetos privados |
-
-**Instruções podem automatizar rotinas**, por exemplo: "Quando eu enviar a transcrição de uma reunião, crie um resumo usando este modelo."
-
-**Dica da aula:** nomes de arquivo que descrevem o conteúdo, porque o Claude usa o nome para achar a informação.
+**Instruções podem automatizar rotinas**, por exemplo: "Quando eu enviar a transcrição de uma reunião, crie um resumo usando este modelo." **Dica:** nomes de arquivo que descrevem o conteúdo.
 
 ## Conceito 4 · Quando a base fica grande (RAG)
 
-Perto do limite da janela de contexto, o Claude para de carregar tudo e passa a **buscar** só os trechos relevantes para a pergunta (*Retrieval Augmented Generation*, RAG). A capacidade do projeto fica até 10 vezes maior, e para você nada muda.
+Perto do limite da janela de contexto, o Claude passa a **buscar** só os trechos relevantes para a pergunta (*Retrieval Augmented Generation*, RAG). A capacidade do projeto fica até 10 vezes maior.
 
 ```mermaid
 flowchart LR
@@ -81,19 +73,13 @@ flowchart LR
 
 *Descrição do diagrama: com poucos arquivos, tudo entra na janela de contexto. Com muitos, o Claude busca só os trechos que a pergunta pede.*
 
-**Ligação com a aula 1:** a mesa fica pequena para o armário inteiro, então o Claude abre só as gavetas que a pergunta pede.
-
 ## Conceito 5 · Trabalhar em equipe
-
-Nos planos Claude for Work (Team e Enterprise), o projeto pode ser compartilhado.
 
 | Nível (nome no curso) | O que a pessoa pode fazer |
 | --- | --- |
 | Can view (pode ver) | Ver o conteúdo, usar os arquivos e conversar, sem mudar nada |
 | Can edit (pode editar) | Mudar instruções, atualizar arquivos, gerenciar membros e contribuir |
-| Owner (dono) | Tudo, inclusive decidir quem vê: pessoas específicas ou a organização inteira |
-
-**Como compartilhar:** **Share** ao lado do nome do projeto; nome ou e-mail, ou "Everyone at [sua organização]". Quem recebe é avisado por e-mail e acha o projeto em **Shared with you**.
+| Owner (dono) | Tudo, inclusive decidir quem vê |
 
 ## Conceito 6 · Boas práticas
 
@@ -104,8 +90,6 @@ flowchart LR
 ```
 
 *Descrição do diagrama: cinco hábitos em sequência, que se repetem enquanto o projeto cresce.*
-
-**Exemplos de projeto citados na aula:** lançamento de produto, apoio a pesquisas, central de um cliente, organização de evento, gerador de descrições de vaga, criação de curso, finanças pessoais e reforma da casa.
 
 ## Reflexão da aula (a responder)
 

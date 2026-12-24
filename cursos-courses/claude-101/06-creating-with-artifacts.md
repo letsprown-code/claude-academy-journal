@@ -1,8 +1,10 @@
-# Aula 6 · Creating with artifacts (Criando com artefatos)
+# Create artifacts with Claude (antes: Creating with artifacts)
 
 | Plataforma | Curso | Aula | Situação | Fonte |
 | --- | --- | --- | --- | --- |
-| Claude Academy (Anthropic) | Claude 101 | 6 de 13 · bloco Organizing your work and knowledge | 🟡 Material pronto; faltam o exercício prático e a marcação na Academy | [Creating with artifacts](https://academy.claude.com/courses/claude-101/creating-with-artifacts) |
+| Claude Academy (Anthropic) | Claude 101 | 4 de 9 · bloco Extend Claude's capabilities (antes: 6 de 13) | ✅ Marcada na Academy · falta o exercício prático | [Create artifacts with Claude](https://academy.claude.com/courses/claude-101/creating-with-artifacts) |
+
+Conferida em 24/12/2026: o conteúdo é o mesmo que estudei; mudaram o nome e a posição no curso.
 
 ## Introdução
 
@@ -52,7 +54,7 @@ flowchart LR
 | 6 slides viram 9, pedido na conversa | Mudança de estrutura: peça na conversa |
 | Comentário num slide de citações | Mudança num lugar só: comentário |
 | Título corrigido por ela mesma | Detalhe: edite você |
-| Conferência de citações e números antes de enviar | *Discernment* e *Diligence* (aula 3) |
+| Conferência de citações e números antes de enviar | *Discernment* e *Diligence* |
 | Datas atualizadas no mesmo arquivo que o time já tinha | Uma versão só, sempre atual |
 
 ## Conceito 3 · O que dá para criar
@@ -66,8 +68,6 @@ flowchart LR
 | Sheets | "Transforme as despesas num orçamento." | Uma planilha para atualizar |
 | Whiteboards | "Organize as ideias por temas num quadro." | Um quadro para brainstorm |
 
-Todos os artefatos ficam guardados num lugar só, formando uma biblioteca de trabalho.
-
 ## Conceito 4 · Como editar: pelo tamanho da mudança
 
 ```mermaid
@@ -79,7 +79,7 @@ flowchart LR
 
 *Descrição do diagrama: mudança grande se pede na conversa; mudança num lugar só vira comentário; detalhe pequeno você mesma edita.*
 
-**Dica da aula:** com várias mudanças, comece pela maior, porque uma frase polida cedo pode mudar de lugar ou sumir quando a estrutura muda.
+**Dica da aula:** com várias mudanças, comece pela maior.
 
 ## Conceito 5 · Compartilhar e exportar
 
@@ -104,7 +104,7 @@ flowchart LR
 
 ## Exercício prático (a fazer)
 
-Transformar um documento recente numa apresentação e depois editá-la com o Claude e sozinha: a história, a ordem dos slides, animações ou cores.
+Transformar um documento recente numa apresentação e depois editá-la com o Claude e sozinha.
 
 ## Termos desta aula
 
