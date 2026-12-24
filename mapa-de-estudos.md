@@ -8,10 +8,10 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (6 de 9 aulas marcadas na Academy; aula 3 estudada, falta marcar) | — |
-| 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA | ⬜ A fazer | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 As 9 aulas estudadas; 6 de 9 marcadas na Academy; falta o quiz | — |
+| 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA (sugerido também na aula 9 do Claude 101) | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
-| 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra | ⬜ A fazer | — |
+| 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra (sugerido também na aula 9) | ⬜ A fazer | — |
 | 5 | Introduction to Claude Cowork | Trabalhar com o Claude em arquivos e projetos reais | ⬜ A fazer | — |
 | 6 | Building effective human-agent teams | Times de pessoas e agentes | ⬜ A fazer | — |
 
@@ -28,13 +28,15 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | 5 · Reach your goals with projects | Projeto com objetivo, contexto e memória; coordenador de projeto. Antes: instruções, base de conhecimento, RAG e permissões |
 | 6 · Do tasks your way with skills | Salvar o meu jeito de fazer como skill; criar, testar, atualizar e combinar com projetos, conectores e artefatos |
 | 7 · Getting better results | Os 4 Ds para conduzir o Claude. Antes: os 5 problemas comuns, iterar e evals |
+| 8 · Use Claude wherever you work | Olhar onde o trabalho está e abrir o Claude ali: desktop, Chrome, chat do time, Office, Meet, Duet; cuidados de cada lugar |
+| 9 · What's next | O curso em 3 blocos; escolher um "prato girando" e levar até o fim; próximos cursos |
 | Saiu do curso · Desktop | Os 3 formatos de trabalho no app de desktop (turno a turno, entregar o trabalho, construir software) |
 
 ## Progresso na plataforma
 
 - 14/12/2026: importei o progresso do Skilljar (vieram só as inscrições no Claude 101 e no Claude Code in action) e marquei as aulas antigas 1 a 4.
 - 24/12/2026: com o curso já reorganizado, a Academy mostra 6 de 9 aulas concluídas: 1, 2, 4, 5, 6 e 7. Faltam as aulas 3, 8 e 9 e o quiz.
-- 24/12/2026: aula 3 estudada e registrada; falta a Letícia marcar na Academy.
+- 24/12/2026: aulas 3, 8 e 9 estudadas e registradas; falta a Letícia marcar na Academy e fazer o quiz.
 
 ## Complementos guardados
 
@@ -45,7 +47,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 ## Fase 2 (opcional, decidir depois da fase 1)
 
-Claude Code 101, Introduction to agent skills e Introduction to subagents.
+Claude Code 101 (sugerido na aula 9 do Claude 101 para quem quer construir ferramentas), Introduction to agent skills e Introduction to subagents.
 
 ## Sobre certificações
 

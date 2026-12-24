@@ -88,7 +88,20 @@ A coluna Origem usa a numeração **atual** do Claude 101 (9 aulas, desde dezemb
 | evals / evaluations | avaliações | Testes simples para ver se a IA serve para uma tarefa | Claude 101 · Aula 7 (versão anterior) |
 | delegate | delegar | Passar uma tarefa para a IA | Claude 101 · Aula 7 |
 | accountable | responsável | Quem responde pelo resultado final | Claude 101 · Aula 7 |
-| desktop app | app de desktop | O programa do Claude instalado no computador | Claude 101 · aula que saiu do curso (Desktop) |
+| bring Claude to your work | levar o Claude até o trabalho | Usar o Claude dentro da ferramenta onde o trabalho já está | Claude 101 · Aula 8 |
+| browser extension | extensão do navegador | O Claude in Chrome, que lê e age nos sites | Claude 101 · Aula 8 |
+| clipboard | área de transferência | Onde fica o que você copia e cola | Claude 101 · Aula 8 |
+| Claude Tag | Claude Tag | O Claude no Slack do time, chamado por menção | Claude 101 · Aula 8 |
+| Claude Meetings | Claude Meetings | O Claude numa chamada do Google Meet (beta) | Claude 101 · Aula 8 |
+| Claude Duet | Claude Duet | O Claude vem até você: olha e-mail e agenda e começa tarefas antes do pedido | Claude 101 · Aula 8 |
+| direct message (DM) | mensagem direta | Conversa só entre você e o Claude no Slack | Claude 101 · Aula 8 |
+| connect a folder | conectar uma pasta | Dar ao Claude acesso a uma pasta do computador | Claude 101 · Aula 8 |
+| plates spinning | pratos girando | As várias tarefas que você equilibra ao mesmo tempo | Claude 101 · Aula 9 |
+| completion badge | certificado de conclusão | O selo que você ganha ao passar no quiz | Claude 101 · Aula 9 |
+| jumping-off point | ponto de partida | O curso de onde você segue para os próximos | Claude 101 · Aula 9 |
+| Tutorials | tutoriais | Guias da Academy com trabalhos para fazer com o Claude | Claude 101 · Aula 9 |
+| collaborator, not a replacement | colaborador, não substituto | O Claude trabalha com você; o julgamento continua seu | Claude 101 · Aula 9 |
+| desktop app | app de desktop | O programa do Claude instalado no computador | Claude 101 · Aula 8 e aula que saiu do curso (Desktop) |
 | turn by turn | turno a turno | Conversa de ida e volta, uma rodada por vez | Claude 101 · aula que saiu do curso (Desktop) |
 | hand off | entregar, passar adiante | Dar a tarefa inteira para o Claude fazer | Claude 101 · aula que saiu do curso (Desktop) |
 | outcome | resultado | O que você quer no final, e não o primeiro passo | Claude 101 · aula que saiu do curso (Desktop) |
