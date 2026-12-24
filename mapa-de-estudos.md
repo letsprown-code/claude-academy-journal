@@ -8,7 +8,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (6 de 9 aulas marcadas na Academy) | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 Em andamento (6 de 9 aulas marcadas na Academy; aula 3 estudada, falta marcar) | — |
 | 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
 | 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra | ⬜ A fazer | — |
@@ -23,6 +23,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | --- | --- |
 | 1 · What is Claude? | O Claude como colaborador: de onde parte, como pensa, o que produz. Antes: caixa de busca × parceiro de pensamento, Constitutional AI, steerable e janela de contexto |
 | 2 · Start your first conversation | Os 4 passos: objetivo, contexto, refinar, verificar; os 3 jeitos de pedir. Antes: o pedido em 3 partes, contexto, ajustar conversando, memória e skills |
+| 3 · Connect Claude to your apps | Conectores: informação atual, fontes para conferir e mudanças que eu aprovo; controle por permissões, escopo, Auto × Manual e desconectar; caso do Jun |
 | 4 · Create artifacts with Claude | O que é um artefato, os tipos, editar pelo tamanho da mudança, compartilhar × exportar |
 | 5 · Reach your goals with projects | Projeto com objetivo, contexto e memória; coordenador de projeto. Antes: instruções, base de conhecimento, RAG e permissões |
 | 6 · Do tasks your way with skills | Salvar o meu jeito de fazer como skill; criar, testar, atualizar e combinar com projetos, conectores e artefatos |
@@ -33,6 +34,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 - 14/12/2026: importei o progresso do Skilljar (vieram só as inscrições no Claude 101 e no Claude Code in action) e marquei as aulas antigas 1 a 4.
 - 24/12/2026: com o curso já reorganizado, a Academy mostra 6 de 9 aulas concluídas: 1, 2, 4, 5, 6 e 7. Faltam as aulas 3, 8 e 9 e o quiz.
+- 24/12/2026: aula 3 estudada e registrada; falta a Letícia marcar na Academy.
 
 ## Complementos guardados
 

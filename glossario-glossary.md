@@ -30,7 +30,7 @@ A coluna Origem usa a numeração **atual** do Claude 101 (9 aulas, desde dezemb
 | defining the task | definir a tarefa | Dizer o que o Claude deve fazer: escrever, analisar, construir | Claude 101 · Aula 2 (versão anterior) |
 | specifying rules | dar as regras | Dizer estilo, tom, formato e exemplos | Claude 101 · Aula 2 (versão anterior) |
 | context | contexto | O que o Claude sabe da sua situação | Claude 101 · Aula 2 |
-| connectors | conectores | Acesso a fontes como o Google Drive | Claude 101 · Aula 2 |
+| connectors | conectores | Ligações entre o Claude e os apps que você já usa (drive, e-mail, chat) | Claude 101 · Aulas 2 e 3 |
 | Instructions | instruções | Preferências escritas nas Configurações que valem para todas as conversas | Claude 101 · Aula 2 (versão anterior) |
 | iterate | ajustar em rodadas | Ir e voltar até a resposta servir | Claude 101 · Aula 2 |
 | follow-up | pergunta de continuação | Pedir mais detalhe ou outro ângulo | Claude 101 · Aula 2 |
@@ -38,6 +38,13 @@ A coluna Origem usa a numeração **atual** do Claude 101 (9 aulas, desde dezemb
 | redirect / restart | corrigir o rumo / recomeçar | Trazer o Claude de volta ou abrir conversa nova | Claude 101 · Aula 2 (versão anterior) |
 | Memory | memória | O Claude guarda o contexto importante das conversas | Claude 101 · Aulas 2 e 5 |
 | workflows | fluxos de trabalho | Os passos que você segue numa tarefa | Claude 101 · Aula 2 (versão anterior) |
+| live access | acesso ao vivo | O Claude lê o que está no app agora, na hora do pedido | Claude 101 · Aula 3 |
+| permissions | permissões | O que a sua conta pode ver e fazer no app; o Claude fica dentro delas | Claude 101 · Aula 3 |
+| scope | escopo | Quais ações o Claude pode fazer em cada app | Claude 101 · Aula 3 |
+| Auto / Manual | automático / manual | Agir sem perguntar ou pedir a sua aprovação antes de agir | Claude 101 · Aula 3 |
+| revoke access | revogar o acesso | Desconectar o app; o Claude deixa de ver e agir nele | Claude 101 · Aula 3 |
+| Connectors Directory | diretório de conectores | Lista oficial com mais de mil conectores para escolher | Claude 101 · Aula 3 |
+| source | fonte | O arquivo ou a mensagem por trás de uma resposta | Claude 101 · Aula 3 |
 | artifact | artefato | Trabalho feito com o Claude que abre ao lado da conversa e pode ser editado e compartilhado | Claude 101 · Aula 4 |
 | deck | apresentação | Conjunto de slides | Claude 101 · Aula 4 |
 | mockup | maquete de tela | Desenho de uma tela para ver como vai ficar | Claude 101 · Aula 4 |
