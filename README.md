@@ -15,11 +15,14 @@ claude-academy-journal/
 ├── cursos-courses/          Um curso por pasta, como na plataforma
 │   └── claude-101/          Curso (README com a lista de aulas)
 │       └── 01-<aula>.md     Uma nota por aula
+├── complementos/            Fontes externas e novidades, com links
 ├── mapa-de-estudos.md       O que já estudei, o que falta e os certificados
 └── glossario-glossary.md    Termos em inglês e português
 ```
 
 **Regra para cursos novos:** `cursos-courses/<curso>/<número>-<aula>.md`, com nomes em letras minúsculas e palavras separadas por hífen. Cada curso tem um README com a tabela de cabeçalho (plataforma, curso, situação e link da fonte) e a lista de aulas.
+
+**Quando a Academy muda um curso:** as notas antigas ficam como registro, e um arquivo de versões novas resume o que mudou. Os números nos nomes dos arquivos seguem a ordem antiga; o README de cada curso mostra a ordem atual.
 
 **Regra de conteúdo:** as notas registram só o que está na plataforma, com as minhas palavras. Nada é acrescentado ou alterado. Eu nunca copio aulas inteiras, e as respostas dos quizzes oficiais não são publicadas.
 
@@ -27,7 +30,7 @@ claude-academy-journal/
 
 | Ordem | Curso | Situação |
 | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | 🟡 Em andamento (4 de 13 aulas) |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | 🟡 Em andamento (6 de 9 aulas) |
 | 2 | AI Fluency: Framework & Foundations | ⬜ A fazer |
 | 3 | AI Fluency for students | ⬜ A fazer |
 | 4 | AI Capabilities and Limitations | ⬜ A fazer |
