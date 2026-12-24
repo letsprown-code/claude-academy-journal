@@ -23,6 +23,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | Claude 101 · Aula 2 | Escrever um pedido em 3 partes (cenário, tarefa, regras); dar contexto com arquivos, conectores e instruções; ajustar a resposta conversando; memória e skills |
 | Claude 101 · Aula 3 | Os 5 problemas mais comuns e como resolver; tratar a primeira resposta como rascunho; os 4 Ds do Framework de AI Fluency; testar o Claude numa tarefa minha (evals) |
 | Claude 101 · Aula 4 | Os 3 formatos de trabalho no app de desktop (turno a turno, entregar o trabalho, construir software) e como escolher o formato pela tarefa |
+| Claude 101 · Aula 5 (em andamento) | O que é um projeto, quando criar, os 3 passos, RAG em bases grandes, permissões e boas práticas |
 
 ## Progresso na plataforma
 
@@ -33,6 +34,7 @@ Em 14/12/2026 importei o progresso do Skilljar para a Claude Academy (vieram só
 | Complemento | Para usar em |
 | --- | --- |
 | [Pensamento crítico, habilidades prévias e IA](complementos/ai-fluency-pensamento-critico-e-ia.md) | AI Fluency · Discernment |
+| [Novidades do Claude em dezembro de 2026](complementos/novidades-claude-dezembro-2026.md) | Contexto atual: "fim do roadmap", novos modelos, nova constituição |
 
 ## Fase 2 (opcional, decidir depois da fase 1)
 

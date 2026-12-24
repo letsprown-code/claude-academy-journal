@@ -18,7 +18,7 @@
 | 02 | Meet Claude | Your first conversation with Claude | [nota](02-your-first-conversation-with-claude.md) | ✅ Estudada, exercício feito |
 | 03 | Meet Claude | Getting better results | [nota](03-getting-better-results.md) | ✅ Estudada, Check your understanding feito |
 | 04 | Meet Claude | How you'll work with Claude on your desktop | [nota](04-how-youll-work-with-claude-on-your-desktop.md) | ✅ Estudada, reflexão feita |
-| 05 | Organizing your work and knowledge | Introduction to projects | — | ⬜ |
+| 05 | Organizing your work and knowledge | Introduction to projects | [nota](05-introduction-to-projects.md) | 🟡 Material pronto, falta a reflexão |
 | 06 | Organizing your work and knowledge | Creating with artifacts | — | ⬜ |
 | 07 | Organizing your work and knowledge | Working with skills | — | ⬜ |
 | 08 | Expanding Claude's reach | Connecting your tools | — | ⬜ |
