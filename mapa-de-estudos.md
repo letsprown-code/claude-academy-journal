@@ -8,7 +8,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 
 | Ordem | Curso | Por que está aqui | Situação | Certificado |
 | --- | --- | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | 🟡 As 9 aulas estudadas; 6 de 9 marcadas na Academy; falta o quiz | — |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | Base: recursos principais do Claude no trabalho | ✅ Concluído em 24/12/2026 (9 de 9 aulas, quiz 10 de 10) | ✅ Emitido em 24/12/2026 |
 | 2 | AI Fluency: Framework & Foundations | Curso central: o Framework 4D de colaboração com IA (sugerido também na aula 9 do Claude 101) | ⬜ A fazer | — |
 | 3 | AI Fluency for students | IA para aprender e para planejar a carreira; exige o Framework 4D | ⬜ A fazer | — |
 | 4 | AI Capabilities and Limitations | Como a IA funciona e onde ela erra (sugerido também na aula 9) | ⬜ A fazer | — |
@@ -31,12 +31,13 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | 8 · Use Claude wherever you work | Olhar onde o trabalho está e abrir o Claude ali: desktop, Chrome, chat do time, Office, Meet, Duet; cuidados de cada lugar |
 | 9 · What's next | O curso em 3 blocos; escolher um "prato girando" e levar até o fim; próximos cursos |
 | Saiu do curso · Desktop | Os 3 formatos de trabalho no app de desktop (turno a turno, entregar o trabalho, construir software) |
+| Quiz | [Lições da prática](cursos-courses/claude-101/licoes-da-pratica.md): o que a minha experiência acrescenta ao curso |
 
 ## Progresso na plataforma
 
 - 14/12/2026: importei o progresso do Skilljar (vieram só as inscrições no Claude 101 e no Claude Code in action) e marquei as aulas antigas 1 a 4.
-- 24/12/2026: com o curso já reorganizado, a Academy mostra 6 de 9 aulas concluídas: 1, 2, 4, 5, 6 e 7. Faltam as aulas 3, 8 e 9 e o quiz.
-- 24/12/2026: aulas 3, 8 e 9 estudadas e registradas; falta a Letícia marcar na Academy e fazer o quiz.
+- 24/12/2026: com o curso já reorganizado, a Academy mostrava 6 de 9 aulas concluídas.
+- 24/12/2026: estudei e marquei as aulas 3, 8 e 9, fiz o quiz (10 de 10) e recebi o certificado de conclusão. **Claude 101 concluído.**
 
 ## Complementos guardados
 
@@ -44,6 +45,7 @@ Legenda: ✅ concluído · 🟡 em andamento · ⬜ a fazer
 | --- | --- |
 | [Pensamento crítico, habilidades prévias e IA](complementos/ai-fluency-pensamento-critico-e-ia.md) | AI Fluency · Discernment |
 | [Novidades do Claude em dezembro de 2026](complementos/novidades-claude-dezembro-2026.md) | Contexto atual: "fim do roadmap", novos modelos, nova constituição |
+| [Privacidade e treinamento com os meus dados](complementos/privacidade-e-treinamento-de-dados.md) | Saber quando as conversas podem ser usadas para treinar o Claude |
 
 ## Fase 2 (opcional, decidir depois da fase 1)
 

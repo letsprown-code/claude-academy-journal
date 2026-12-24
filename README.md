@@ -30,7 +30,7 @@ claude-academy-journal/
 
 | Ordem | Curso | Situação |
 | --- | --- | --- |
-| 1 | [Claude 101](cursos-courses/claude-101/README.md) | 🟡 Em andamento (6 de 9 aulas) |
+| 1 | [Claude 101](cursos-courses/claude-101/README.md) | ✅ Concluído em 24/12/2026, com certificado |
 | 2 | AI Fluency: Framework & Foundations | ⬜ A fazer |
 | 3 | AI Fluency for students | ⬜ A fazer |
 | 4 | AI Capabilities and Limitations | ⬜ A fazer |
@@ -56,6 +56,8 @@ Quero que qualquer pessoa consiga ler este material. Por isso uso linguagem simp
 This is my learning journal for the free courses on [Claude Academy](https://academy.claude.com/), Anthropic's learning platform. The courses are in English; I study them in Portuguese and write down, in my own words, what I learned in each lesson, plus an English–Portuguese glossary of the terms used in lessons and quizzes.
 
 Notes are my own summaries. The original content belongs to Anthropic, and the links point to it. Official quiz answers are never published here.
+
+**Completed:** Claude 101 (December 24, 2026, with completion badge).
 
 ## Autora · Author
 
